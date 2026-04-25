@@ -57,6 +57,7 @@ O projeto segue uma arquitetura de separação de responsabilidades:
 2.  Execute `flutter pub get` no terminal para instalar as dependências (pacote `http`).
 3.  Certifique-se de que a logo está no caminho `assets/images/png-logo.png`.
 4.  Rode o projeto em um emulador ou dispositivo físico com `flutter run`.
+5.  Pode ser que o CORS bloqueie a busca pela API e não carregue. Nesse caso inicei o código com `flutter run -d chrome --web-browser-flag "--disable-web-security`
 
 ---
 
